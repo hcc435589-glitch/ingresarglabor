@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indumentaria Laboral Buenos Aires | Ropa de Trabajo Profesional | Equipos de Seguridad</title>
+    <meta name="description" content="Especialistas en indumentaria laboral en Buenos Aires. Ropa de trabajo, calzado de seguridad, EPP. Envíos a toda la provincia. Calidad profesional garantizada.">
+    <meta name="keywords" content="indumentaria laboral, ropa de trabajo, calzado seguridad, EPP, Buenos Aires, uniformes laborales, protección personal">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:title" content="Indumentaria Laboral Buenos Aires - Equipos de Seguridad">
+    <meta property="og:description" content="La mejor indumentaria laboral de Buenos Aires. Calidad profesional, precios competitivos.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://indumentarialaboral.com.ar">
+    
+    <!-- Schema.org para Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Indumentaria Laboral Buenos Aires",
+        "description": "Especialistas en indumentaria laboral y equipos de protección personal",
+        "telephone": "+54-11-4567-8900",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Av. San Martin 1234",
+            "addressLocality": "La Plata",
+            "addressRegion": "Buenos Aires",
+            "postalCode": "1900",
+            "addressCountry": "AR"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "-34.9214",
+            "longitude": "-57.9544"
+        },
+        "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-13:00",
+        "priceRange": "$$"
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Header moderno */
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            background: linear-gradient(45deg, #fff, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+        }
+
+        .contact-btn {
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            color: white !important;
+            padding: 0.7rem 1.5rem !important;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255,107,53,0.4);
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(255,107,53,0.6);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 120px 0 80px;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="rgba(255,255,255,0.1)" points="0,1000 1000,0 1000,1000"/></svg>');
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #fff, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-primary,
+        .cta-secondary {
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .cta-primary {
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            color: white;
+            box-shadow: 0 6px 20px rgba(255,107,53,0.4);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(255,107,53,0.6);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: white;
+            border-color: white;
+        }
+
+        .cta-secondary:hover {
+            background: white;
+            color: #667eea;
+            transform: translateY(-3px);
+        }
+
+        /* Productos destacados */
+        .productos {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: left 0.6s;
+        }
+
+        .product-card:hover::before {
+            left: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        }
+
+        .product-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .product-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .product-card p {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .product-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102,126,234,0.4);
+        }
+
+        /* Servicios */
+        .servicios {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-item {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            opacity: 0.8;
+        }
+
+        .service-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Testimonios */
+        .testimonios {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .testimonial::before {
+            content: '"';
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-size: 4rem;
+            color: #667eea;
+            opacity: 0.3;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            color: #666;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .testimonial-company {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Formulario de contacto */
+        .contacto {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateX(10px);
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            min-width: 40px;
+        }
+
+        .contact-form {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem;
+            border: none;
+            border-radius: 10px;
+            background: rgba(255,255,255,0.9);
+            color: #333;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            background: white;
+            box-shadow: 0 0 20px rgba(255,255,255,0.3);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(255,107,53,0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: #ffd700;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #bbb;
+            text-decoration: none;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .footer-section a:hover {
+            color: #ffd700;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #444;
+            padding-top: 1rem;
+            text-align: center;
+            color: #888;
+        }
+
+        /* WhatsApp flotante */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 20px;
+            right: 20px;
+            background: #25d366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.2);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* Animaciones suaves */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Badge de calidad */
+        .quality-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(45deg, #ffd700, #ffed4e);
+            color: #333;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+        }
+
+        /* Sección de marcas */
+        .marcas {
+            padding: 60px 0;
+            background: white;
+            text-align: center;
+        }
+
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .brand-item {
+            padding: 1rem;
+            opacity: 0.7;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #666;
+            border: 2px solid #eee;
+            border-radius: 10px;
+        }
+
+        .brand-item:hover {
+            opacity: 1;
+            transform: scale(1.05);
+            border-color: #667eea;
+            color: #667eea;
+        }
+
+        /* Stats section */
+        .stats {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #34495e, #2c3e50);
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .stat-item {
+            padding: 2rem;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #ffd700;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">🦺 Indumentaria Laboral</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto" class="contact-btn">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="quality-badge">✨ Calidad Premium</div>
+        <div class="hero-content fade-in">
+            <h1>Indumentaria Laboral de Primera Calidad</h1>
+            <p>Especialistas en ropa de trabajo, calzado de seguridad y equipos de protección personal en Buenos Aires. Protegemos a tu equipo con la mejor calidad del mercado.</p>
+            <div class="cta-buttons">
+                <a href="#contacto" class="cta-primary">Solicitar Cotización</a>
+                <a href="tel:+541145678900" class="cta-secondary">📞 Llamar Ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <div class="stat-label">Años de Experiencia</div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5000+</span>
+                    <div class="stat-label">Clientes Satisfechos</div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <div class="stat-label">Marcas Reconocidas</div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24h</span>
+                    <div class="stat-label">Respuesta Rápida</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="productos">
+        <div class="container">
+            <h2 class="section-title">Nuestros Productos Estrella</h2>
+            <p class="section-subtitle">Equipamiento profesional para todas las industrias. Calidad garantizada y precios competitivos en toda la provincia de Buenos Aires.</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">👕</div>
+                    <h3>Ropa de Trabajo</h3>
+                    <p>Uniformes, overoles, camisas, pantalones y chalecos de alta resistencia. Todas las tallas y colores disponibles.</p>
+                    <a href="#contacto" class="product-btn">Ver Catálogo</a>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">👢</div>
+                    <h3>Calzado de Seguridad</h3>
+                    <p>Botines y zapatos con punta de acero, antideslizantes y dieléctricos. Certificados bajo normas internacionales.</p>
+                    <a href="#contacto" class="product-btn">Ver Modelos</a>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">🥽</div>
+                    <h3>Equipos de Protección</h3>
+                    <p>Cascos, gafas, guantes, máscaras y arneses. Todo lo necesario para la seguridad laboral completa.</p>
+                    <a href="#contacto" class="product-btn">Consultar EPP</a>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">🦺</div>
+                    <h3>Chalecos Reflectivos</h3>
+                    <p>Alta visibilidad para trabajos nocturnos y en rutas. Diversos modelos y certificaciones disponibles.</p>
+                    <a href="#contacto" class="product-btn">Ver Opciones</a>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">🧤</div>
+                    <h3>Guantes Especializados</h3>
+                    <p>Para soldadura, manipulación química, corte y uso general. Diferentes materiales y niveles de protección.</p>
+                    <a href="#contacto" class="product-btn">Elegir Guantes</a>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">⛑️</div>
+                    <h3>Cascos y Protección</h3>
+                    <p>Cascos industriales, protectores auditivos y respiratorios. Cumplimiento de todas las normativas.</p>
+                    <a href="#contacto" class="product-btn">Ver Protección</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marcas -->
+    <section class="marcas">
+        <div class="container">
+            <h2 class="section-title">Trabajamos con las Mejores Marcas</h2>
+            <div class="brands-grid">
+                <div class="brand-item">OMBU</div>
+                <div class="brand-item">PAMPERO</div>
+                <div class="brand-item">GRAFA</div>
+                <div class="brand-item">FUNCIONAL</div>
+                <div class="brand-item">INDUSTRIAS ROCK</div>
+                <div class="brand-item">Y MUCHAS MÁS</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2 class="section-title">¿Por Qué Elegirnos?</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <div class="service-icon">🚚</div>
+                    <h3>Envío a Toda la Provincia</h3>
+                    <p>Llegamos a todos los rincones de Buenos Aires con nuestro servicio de logística especializada.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">💰</div>
+                    <h3>Mejores Precios</h3>
+                    <p>Precios mayoristas y descuentos especiales para empresas. Financiación disponible.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Garantía de Calidad</h3>
+                    <p>Todos nuestros productos cuentan con garantía y certificaciones internacionales.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">👥</div>
+                    <h3>Asesoramiento Experto</h3>
+                    <p>Nuestro equipo te ayuda a elegir el equipamiento ideal para tu industria específica.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">⚡</div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Stock permanente y entregas en 24-48hs en AMBA. Servicio express disponible.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">📞</div>
+                    <h3>Atención Personalizada</h3>
+                    <p>Servicio al cliente dedicado con atención telefónica y WhatsApp las 24 horas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonios">
+        <div class="container">
+            <h2 class="section-title">Lo Que Dicen Nuestros Clientes</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        Excelente calidad en todos los productos. Llevamos 3 años trabajando con ellos y nunca nos defraudaron. Los precios son muy competitivos y el servicio es impecable.
+                    </div>
+                    <div class="testimonial-author">Carlos Mendoza</div>
+                    <div class="testimonial-company">Constructora del Sur SA</div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        La entrega fue súper rápida y el asesoramiento profesional. Nos ayudaron a elegir exactamente lo que necesitábamos para nuestro equipo de soldadores.
+                    </div>
+                    <div class="testimonial-author">María González</div>
+                    <div class="testimonial-company">Metalúrgica La Plata</div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        Precios increíbles y stock siempre disponible. El WhatsApp funciona perfecto para hacer pedidos rápidos. Muy recomendables.
+                    </div>
+                    <div class="testimonial-author">Roberto Silva</div>
+                    <div class="testimonial-company">Fábrica Textil Norte</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contactanos Ahora</h3>
+                    <p>Estamos ubicados en el corazón de Buenos Aires, listos para atenderte y asesorarte en todo lo que necesites.</p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Dirección:</strong><br>
+                            Av. San Martín 1234, La Plata<br>
+                            Buenos Aires, Argentina (CP: 1900)
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Teléfonos:</strong><br>
+                            (011) 4567-8900<br>
+                            (0221) 456-7890
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <strong>WhatsApp:</strong><br>
+                            +54 9 11 5678-9012<br>
+                            <small>¡Respuesta inmediata!</small>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <strong>Email:</strong><br>
+                            ventas@indumentarialaboral.com.ar<br>
+                            info@indumentarialaboral.com.ar
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <strong>Horarios:</strong><br>
+                            Lun a Vie: 8:00 a 18:00hs<br>
+                            Sábados: 9:00 a 13:00hs
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Solicitar Cotización</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nombre">Nombre y Apellido *</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="empresa">Empresa</label>
+                            <input type="text" id="empresa" name="empresa">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telefono">Teléfono *</label>
+                            <input type="tel" id="telefono" name="telefono" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="localidad">Localidad (Buenos Aires)</label>
+                            <input type="text" id="localidad" name="localidad" placeholder="Ej: La Plata, Quilmes, etc.">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="producto">Producto de Interés</label>
+                            <select id="producto" name="producto">
+                                <option value="">Seleccionar...</option>
+                                <option value="ropa-trabajo">Ropa de Trabajo</option>
+                                <option value="calzado-seguridad">Calzado de Seguridad</option>
+                                <option value="epp">Equipos de Protección Personal</option>
+                                <option value="chalecos">Chalecos Reflectivos</option>
+                                <option value="guantes">Guantes Especializados</option>
+                                <option value="cascos">Cascos y Protección</option>
+                                <option value="varios">Varios Productos</option>
+                                <option value="asesoria">Asesoría Completa</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cantidad">Cantidad Aproximada</label>
+                            <input type="text" id="cantidad" name="cantidad" placeholder="Ej: 10 unidades, 50 empleados, etc.">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje / Consulta *</label>
+                            <textarea id="mensaje" name="mensaje" required placeholder="Cuéntanos qué necesitas. Mientras más detalles nos brindes, mejor podremos asesorarte y cotizar."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">📧 Enviar Consulta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🦺 Indumentaria Laboral</h3>
+                    <p>Especialistas en equipamiento profesional para la seguridad laboral en toda la provincia de Buenos Aires.</p>
+                    <p><strong>15 años</strong> protegiendo a trabajadores de toda la región.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Productos Destacados</h3>
+                    <a href="#contacto">Ropa de Trabajo</a>
+                    <a href="#contacto">Calzado de Seguridad</a>
+                    <a href="#contacto">Equipos de Protección</a>
+                    <a href="#contacto">Chalecos Reflectivos</a>
+                    <a href="#contacto">Guantes y EPP</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Zonas de Cobertura</h3>
+                    <p>La Plata • Quilmes • Berazategui</p>
+                    <p>Florencio Varela • Avellaneda</p>
+                    <p>Lomas de Zamora • Banfield</p>
+                    <p>Lanús • San Isidro</p>
+                    <p><strong>¡Y toda la provincia!</strong></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacto Directo</h3>
+                    <p>📞 (011) 4567-8900</p>
+                    <p>📱 +54 9 11 5678-9012</p>
+                    <p>✉️ ventas@indumentarialaboral.com.ar</p>
+                    <p>📍 Av. San Martín 1234, La Plata</p>
+                    <p>🕒 Lun-Vie 8-18hs | Sáb 9-13hs</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Indumentaria Laboral Buenos Aires. Todos los derechos reservados. | Diseño web optimizado para Google Ads</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Flotante -->
+    <a href="https://wa.me/5491156789012?text=Hola!%20Me%20interesa%20cotizar%20indumentaria%20laboral" class="whatsapp-float" target="_blank" title="Contactar por WhatsApp">
+        📱
+    </a>
+
+    <script>
+        // Animaciones suaves al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observar elementos para animaciones
+        document.querySelectorAll('.product-card, .service-item, .testimonial').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Scroll suave para enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Manejo del formulario
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Obtener datos del formulario
+            const formData = new FormData(this);
+            const datos = Object.fromEntries(formData);
+            
+            // Construir mensaje para WhatsApp
+            let mensaje = `🦺 *NUEVA CONSULTA INDUMENTARIA LABORAL* 🦺\n\n`;
+            mensaje += `👤 *Cliente:* ${datos.nombre}\n`;
+            if (datos.empresa) mensaje += `🏢 *Empresa:* ${datos.empresa}\n`;
+            mensaje += `📞 *Teléfono:* ${datos.telefono}\n`;
+            mensaje += `✉️ *Email:* ${datos.email}\n`;
+            if (datos.localidad) mensaje += `📍 *Localidad:* ${datos.localidad}\n`;
+            if (datos.producto) mensaje += `🛒 *Producto:* ${datos.producto}\n`;
+            if (datos.cantidad) mensaje += `📊 *Cantidad:* ${datos.cantidad}\n`;
+            mensaje += `💬 *Consulta:* ${datos.mensaje}\n\n`;
+            mensaje += `¡Gracias por contactarnos! 😊`;
+            
+            // Redirigir a WhatsApp
+            const whatsappURL = `https://wa.me/5491156789012?text=${encodeURIComponent(mensaje)}`;
+            window.open(whatsappURL, '_blank');
+            
+            // Mostrar mensaje de confirmación
+            alert('¡Perfecto! Te estamos redirigiendo a WhatsApp para completar tu consulta. 📱');
+            
+            // Limpiar formulario
+            this.reset();
+        });
+
+        // Números animados en estadísticas
+        function animateNumbers() {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const target = parseInt(stat.textContent);
+                const increment = target / 100;
+                let current = 0;
+                
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        stat.textContent = target + (stat.textContent.includes('+') ? '+' : '') + (stat.textContent.includes('h') ? 'h' : '');
+                        clearInterval(timer);
+                    } else {
+                        stat.textContent = Math.floor(current) + (stat.textContent.includes('+') ? '+' : '') + (stat.textContent.includes('h') ? 'h' : '');
+                    }
+                }, 50);
+            });
+        }
+
+        // Activar animación de números cuando sea visible
+        const statsSection = document.querySelector('.stats');
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateNumbers();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+
+        // Header que se hace más pequeño al hacer scroll
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > 100) {
+                header.style.padding = '0.5rem 0';
+            } else {
+                header.style.padding = '1rem 0';
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+
+        // Efecto hover para las tarjetas de productos
+        document.querySelectorAll('.product-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.background = 'linear-gradient(135deg, #fff 0%, #f8f9ff 100%)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.background = 'white';
+            });
+        });
+
+        // Validación mejorada del formulario
+        const inputs = document.querySelectorAll('input[required], textarea[required]');
+        inputs.forEach(input => {
+            input.addEventListener('blur', function() {
+                if (!this.value.trim()) {
+                    this.style.borderLeft = '4px solid #ff6b35';
+                } else {
+                    this.style.borderLeft = '4px solid #28a745';
+                }
+            });
+        });
+
+        // Efecto parallax sutil en el hero
+        window.addEventListener('scroll', function() {
+            const hero = document.querySelector('.hero');
+            const scrolled = window.pageYOffset;
+            const rate = scrolled * -0.5;
+            
+            if (hero) {
+                hero.style.backgroundPosition = `center ${rate}px`;
+            }
+        });
+    </script>
+</body>
+</html>
+                
